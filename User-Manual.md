@@ -1,29 +1,29 @@
 <h2 align="center">User Manual 👩🏽‍🏫</h2>
 
 ## Table of contents:
-- General
-- Loading an event log file
-- Navigation
-  - Navigationbar menu
-  - Zoom & Pan
-- Visualisation of the Log Skeleton
-  - Nodes
-  - Arrows
-  - Node coloring
-  - Edge filtering
-  - Activity tooltip
-- Forbidden & Required activities
-- Filtering activities
-- Filtering relationships
-- Noise Threshold
-- Troubleshooting
+- [General](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#general)
+- [Loading an event log file](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#loading-an-event-log-file)
+- [Navigation](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigation)
+  - [Navigationbar menu](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigationbar-menu)
+  - [Zoom & Pan](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#zoom--pan)
+- [Visualisation of the Log Skeleton](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#visualisation-of-the-log-skeleton)
+  - [Nodes](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#visualisation-of-the-log-skeleton)
+  - [Edges](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#edges)
+  - [Node coloring](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#node-coloring)
+  - [Edge filtering](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#edge-filtering)
+  - [Activity tooltip](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#activity-tooltip)
+- [Forbidden & Required activities](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#forbidden--required-activities)
+- [Filtering activities](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#filtering-activities)
+- [Filtering relationships](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#filtering-activities)
+- [Noise Threshold](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#noise-threshold)
+- [Troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#noise-threshold)
 
 ## General
 
 This web-based application provides a way to visulalize a Log Skleton model in an interactive way. For further information on the **Log Skeleton** and **Event logs** please click [here](https://arxiv.org/abs/1806.08247).
 A hosted version of the application can be found [here](https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app).
 
-#### Loading an event log file
+## Loading an event log file
 
 The application supports two types of event log files, other file types will not be accepted.
 
@@ -59,7 +59,7 @@ As in the first section, a _file picker_ will appear to choose a `.xes` or `.csv
 Continue reading at _Transistion to the main view_.
 
 ###### Use `Example event log`
-A thrid way to get started is by clicking on the `Use example event log` button right below the green `Load event log file` button mentioned in the first section.
+A third way to get started is by clicking on the `Use example event log` button right below the green `Load event log file` button mentioned in the first section.
 
 <img src="imgs/use-example.png" width="300px"/>
 
@@ -112,7 +112,7 @@ The nodes of the graph represent the activities in the event log. Additionally t
 The name of the activity is trimmed to fit into the size of the circle. You can determine the actual name of the activity by either hovering over the text and wait for the full name to appear or by clicking on the name.
 
 
-#### Arrows
+#### Edges
 
 The relationships of the log skeleton model are indicated by edges in the graph representation between two activities.
 The markers on the start the end of the edge define the type/s of relationship between activities.
