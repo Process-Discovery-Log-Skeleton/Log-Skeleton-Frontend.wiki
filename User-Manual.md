@@ -21,7 +21,7 @@
 ## General
 
 This web-based application provides a way to visulalize a Log Skleton model in an interactive way. For further information on the **Log Skeleton** and **Event logs** please click [here](https://arxiv.org/abs/1806.08247).
-A hosted version of the application can be found [here](https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app).
+The running application can be found following this link: https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app.
 
 ## Loading an event log file
 
@@ -42,9 +42,9 @@ One way to load an event log is by using the `Load event log file` button in the
 
 After clicking on the button a _file picker_ will appear.
 Choose your `.xes` or `.csv` file and submit the file.
-Continue reading at _Transistion to the main view_.
+Continue reading at [Transistion to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
-In case of any Errors or unexpected behaviour, please head over to the _TROUBLESHOOTING_ page for more information.
+In case of any Errors or unexpected behaviour, please head over to the [troubleshooing](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) for more information.
 
 ###### 2. Use the `New event log` button
 Another way to load an event log is by using the `New event log` button.
@@ -56,7 +56,7 @@ After that click on `+ New eventlog`:
 <img src="imgs/new-event-log.png" width="300px"/>
 
 As in the first section, a _file picker_ will appear to choose a `.xes` or `.csv` file. Choose your event log file and submit it.
-Continue reading at _Transistion to the main view_.
+Continue reading at [Transistion to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
 ###### Use `Example event log`
 A third way to get started is by clicking on the `Use example event log` button right below the green `Load event log file` button mentioned in the first section.
@@ -68,9 +68,9 @@ After you have chosen your event log file and was successfully uploaded (inidica
 
 You should find yourself in a similar view like this:
 
-<img src="imgs/main-view.png" width="600px"/>
+<img src="imgs/main-view.png"/>
 
-For any unexpected behaviour, please head over to the _TROUBLESHOOTING_ section.
+For any unexpected behaviour, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) section.
 
 ## Navigation
 
@@ -80,7 +80,7 @@ For any unexpected behaviour, please head over to the _TROUBLESHOOTING_ section.
 
 ###### 1. `New event log`
 
-For further info on this button please click _HERE_
+For further info on this button please click [here](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#2-use-the-new-event-log-button)
 
 ###### 2. `Clear`
 
@@ -257,7 +257,7 @@ Probably the backend servers are currently down. Just try to come back later.
 ###### `File type not supported`
 This error message indicates the you have chosen a wrong file type.
 The application only supports `.xes` or `.csv` files.
-Head over to the importing section of the User Manual for more information on how to impoort files.
+Head over to the [importing section](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#loading-an-event-log-file) of the User Manual for more information on how to impoort files.
 
 ###### `Could not import file`
 This error message indicates that the file you have chosen is broken.
