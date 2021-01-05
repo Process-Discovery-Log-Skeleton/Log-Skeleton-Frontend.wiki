@@ -1,0 +1,266 @@
+<h2 align="center">User Manual 👩🏽‍🏫</h2>
+
+## Table of contents:
+- General
+- Loading an event log file
+- Navigation
+  - Navigationbar menu
+  - Zoom & Pan
+- Visualisation of the Log Skeleton
+  - Nodes
+  - Arrows
+  - Node coloring
+  - Edge filtering
+  - Activity tooltip
+- Forbidden & Required activities
+- Filtering activities
+- Filtering relationships
+- Noise Threshold
+- Troubleshooting
+
+## General
+
+This web-based application provides a way to visulalize a Log Skleton model in an interactive way. For further information on the **Log Skeleton** and **Event logs** please click [here](https://arxiv.org/abs/1806.08247).
+A hosted version of the application can be found [here](https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app).
+
+#### Loading an event log file
+
+The application supports two types of event log files, other file types will not be accepted.
+
+1. [XES](http://www.xes-standard.org/_media/xes/xesstandarddefinition-2.0.pdf)
+2. [CSV](http://www.processmining.org/logs/csv)
+
+Please head over to the linked pages to read about standard definitions.
+
+In order to load an event log file there are two seperate ways.
+
+###### 1. Use the green `Load event log file` button
+
+One way to load an event log is by using the `Load event log file` button in the center of the staring page.
+
+<img src="imgs/load-event-log-button.png" width="300px"/>
+
+After clicking on the button a _file picker_ will appear.
+Choose your `.xes` or `.csv` file and submit the file.
+Continue reading at _Transistion to the main view_.
+
+In case of any Errors or unexpected behaviour, please head over to the _TROUBLESHOOTING_ page for more information.
+
+###### 2. Use the `New event log` button
+Another way to load an event log is by using the `New event log` button.
+Open the navigation menu on the top right:
+<img src="imgs/nav-menu.png" width="600px"/>
+
+After that click on `+ New eventlog`:
+
+<img src="imgs/new-event-log.png" width="300px"/>
+
+As in the first section, a _file picker_ will appear to choose a `.xes` or `.csv` file. Choose your event log file and submit it.
+Continue reading at _Transistion to the main view_.
+
+###### Use `Example event log`
+A thrid way to get started is by clicking on the `Use example event log` button right below the green `Load event log file` button mentioned in the first section.
+
+<img src="imgs/use-example.png" width="300px"/>
+
+###### Transistion to the main view
+After you have chosen your event log file and was successfully uploaded (inidicated by the `Registered event log` notification) the application will transition into the main view.
+
+You should find yourself in a similar view like this:
+
+<img src="imgs/main-view.png" width="600px"/>
+
+For any unexpected behaviour, please head over to the _TROUBLESHOOTING_ section.
+
+## Navigation
+
+#### Navigationbar menu
+
+<img src="imgs/nav-menu-unannotated.png" width="400px"/>
+
+###### 1. `New event log`
+
+For further info on this button please click _HERE_
+
+###### 2. `Clear`
+
+The `Clear` button provides a way to return back to the starting page of the application.
+By clicking on the button the application will get reset and the log skeleton model will get removed.
+
+###### 3. `Reset`
+
+The `Reset` button provides a way to reset the application.
+In contrast to the `Clear` button this time the log-skeleton model will not be removed. The only thing that happens is that all the settings are reset to its default value.
+
+#### Zoom & Pan
+
+The Log-Skeleton graph view provides a way to zoom in and out and pan the graph.
+
+Zooming can be done with the mouse wheel while hovering over the main view.
+The zooming is limited to a minimum of `50%` and up to `600%`.
+The current zoom level can be seen in the top left corner of the main view while you are zooming (It will disappear after the zooming). 
+
+By dragging the main view with your mouse you can move either the entire graph around or by dragging on the text of a node you can move a single node around.
+
+## Visualisation of the Log Skeleton
+
+The log skeleton model is visualized in a graph model.
+
+#### Nodes
+The nodes of the graph represent the activities in the event log. Additionally the activities of the extended traces are added. The `Trace-Start` activity is indicated by the `🚀` icon and the `Trace-End` by the `🏁` icon.
+
+The name of the activity is trimmed to fit into the size of the circle. You can determine the actual name of the activity by either hovering over the text and wait for the full name to appear or by clicking on the name.
+
+
+#### Arrows
+
+The relationships of the log skeleton model are indicated by edges in the graph representation between two activities.
+The markers on the start the end of the edge define the type/s of relationship between activities.
+
+###### `always after`
+The `always after` relationship is indicated by an outlinded rectangle on the one side and an filled arrow head on the other side of the edge.
+
+<img src="imgs/always_after.png" width="200px"/>
+
+In the example above `check ticket` is `always after` `register request`.
+
+###### `always before`
+The `always before` relationship is indicated by an outlinded rectangle and a filled arrowhead both on the same side of the edge.
+
+<img src="imgs/always_before.png" width="200px"/>
+
+In the example above `register request` is `always before` `check ticket`.
+
+###### `never together`
+The `never together` relationship is indicated by filled rectangles on both sides of the edge.
+
+<img src="imgs/never_together.png" width="200px">
+
+In the example above `pay compensation` is `never together` with `reject request`.
+
+###### `next one way`
+The `next one way` relationship is indicated by an outlined circle on the one side of the edge and a filled arrowhead on the other.
+
+The `next one way` corresponds to the `directly follows` relationship in the linked paper. Further the `directly follows counter` is not visulalized in the application.
+
+<img src="imgs/next_one_way.png" width="200px"/>
+
+In the example above `reinitate request` is `directly followed` by `examine thorougly`.
+
+###### `next both ways`
+
+The `next both ways` relationship is indicated by an outlined circle and a filled arrowhead on both sides of the edge.
+The `next both ways` relatonship corresponds to the `next one way` relationship in both directions.
+
+<img src="imgs/next_both_ways.png" width="200px"/>
+
+In the example above `check ticket` and `examine thorougly`   `directly follow` each other in both directions. That means they are `next both ways`.
+
+#### Node coloring
+
+The color of the nodes indicate the `equivalence` relationship. Nodes with the same color are in the same equivalence class.
+
+<img src="imgs/equivalence.png" width="200px">
+
+In the example above `decide` and `check ticket` are in the same equivalence class but `pay compensation` is not.
+
+#### Edge filtering
+
+In order not to clutter up the entire graph with information the graph is often represented in a reduced way.
+
+###### 1. Transitive reduction of the `always` relationship
+
+Since both `always` relationships are trasitive it does not make sense to show every pair in the relationship.
+Instead the _transitive reduction_ of the relationship is shown. That means in the actual relationship every node has an edge to all nodes it can reach starting form itself.
+
+###### 2. Relationship hierarchy
+
+Sometimes it can happen that two activities appear together in multiple relationships. For example it can happen that a pair is both in `always after` and in `next one way`.
+In that case the only the `always after` edge will be shown since this provides more information than `next one way`.
+
+Same principle applies for `always before` relationship.
+
+###### 3. Relationship merge
+
+Nevertheless, in some cases it is possible to merge the edges of the relationship. 
+
+For example the `always after` and `always before` relationship can be displayed together.
+
+<img src="imgs/always_after_before.png" width="200px">
+
+The example above shows how the edges can be merged together.
+
+<img src="imgs/next_before.png" width="200px">
+
+The example above show how the `next one way` and `always before` can be merged together.
+
+The same principle can apply to other types of relationship pairs.
+
+#### Activity tooltip
+
+By clicking on a node the application is going toi present a 
+tooltip in order to display the full name on the node alongside the `counter` relationship of the log skeleton.
+
+<img src="imgs/counter.png" width="300px">
+
+The example above shows the tooltip for the `register request` activity.
+
+
+## Forbidden & Required activities
+
+On the left side of the application the `required` and `forbidden` activities can be set.
+
+<img src="imgs/forbid-req.png">
+
+By clicking onto certain activities they will either be _required_ or _forbidden_. Red marked activites indicates `forbidden` and green marked indicate `required`.
+
+Forbidden activites means that only traces will be included into the analysis that **do not** include all the forbidden activities.
+
+Required activities means that only traces will be included into te analysis that include **all** of the required activities.
+
+## Filtering activities
+
+On the right hand upper side of the application the graph can be filtered to only display certain activities.
+
+<img src="imgs/filter-ac.png">
+
+Blue marked activities indicate that these activities are shown while gray marked activities indicate that they are not shown. 
+
+Remember that the `always` relationships are transitive. That means that not showing a certain activity may causes other edges no show up.
+
+## Filtering relationships
+
+On the right hand side of the application the graph can be filterd to only display certain relationships
+
+<img src="imgs/filter-rel.png">
+
+As in the activity filtering: Blue marked relationships indicate the relationships that are shown currently while the gray relationships indicate the ones that are not shown.
+
+
+## Noise Threshold
+
+On the right hand lower side of the application the `noise threshold` can be adjusted.
+
+<img src="imgs/nosie.png">
+
+The `noise threshold` only applies to `always after`, `always before`, `never together` and `equivalence`.
+
+Setting the `noise threshold` parameter to a certain percentage `x` means that the condition for two activities to be in a certain relationship has to be true in `1 - x` traces.
+
+
+## Troubleshooting 
+
+###### `Failed to fetch`
+This error indicates that something is broken in the backend.
+Probably the backend servers are currently down. Just try to come back later.
+
+###### `File type not supported`
+This error message indicates the you have chosen a wrong file type.
+The application only supports `.xes` or `.csv` files.
+Head over to the importing section of the User Manual for more information on how to impoort files.
+
+###### `Could not import file`
+This error message indicates that the file you have chosen is broken.
+Probably the event log you have imported has a syntactical error.
+Further check if all of you traces and activities follow the `concept:name` standard (only applies to `.xes` files).
+
