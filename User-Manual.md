@@ -20,7 +20,7 @@
 
 ## General
 
-This web-based application provides a way to visulalize a Log Skleton model in an interactive way. For further information on the **Log Skeleton** and **Event logs** please click [here](https://arxiv.org/abs/1806.08247).
+This web-based application provides a way to visualize a Log Skeleton model in an interactive way. For further information on the **Log Skeleton** and **Event logs** please click [here](https://arxiv.org/abs/1806.08247).
 The running application can be found following this link: https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app.
 
 ## Loading an event log file
@@ -32,7 +32,7 @@ The application supports two types of event log files, other file types will not
 
 Please head over to the linked pages to read about standard definitions.
 
-In order to load an event log file there are two seperate ways.
+In order to load an event log file there are two separate ways.
 
 ###### 1. Use the green `Load event log file` button
 
@@ -42,9 +42,9 @@ One way to load an event log is by using the `Load event log file` button in the
 
 After clicking on the button a _file picker_ will appear.
 Choose your `.xes` or `.csv` file and submit the file.
-Continue reading at [Transistion to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
+Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
-In case of any Errors or unexpected behaviour, please head over to the [troubleshooing](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) for more information.
+In case of any Errors or unexpected behaviour, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) for more information.
 
 ###### 2. Use the `New event log` button
 Another way to load an event log is by using the `New event log` button.
@@ -56,15 +56,15 @@ After that click on `+ New eventlog`:
 <img src="imgs/new-event-log.png" width="300px"/>
 
 As in the first section, a _file picker_ will appear to choose a `.xes` or `.csv` file. Choose your event log file and submit it.
-Continue reading at [Transistion to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
+Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
 ###### Use `Example event log`
 A third way to get started is by clicking on the `Use example event log` button right below the green `Load event log file` button mentioned in the first section.
 
 <img src="imgs/use-example.png" width="300px"/>
 
-###### Transistion to the main view
-After you have chosen your event log file and was successfully uploaded (inidicated by the `Registered event log` notification) the application will transition into the main view.
+###### Transition to the main view
+After you have chosen your event log file and was successfully uploaded (indicated by the `Registered event log` notification) the application will transition into the main view.
 
 You should find yourself in a similar view like this:
 
@@ -118,14 +118,14 @@ The relationships of the log skeleton model are indicated by edges in the graph 
 The markers on the start the end of the edge define the type/s of relationship between activities.
 
 ###### `always after`
-The `always after` relationship is indicated by an outlinded rectangle on the one side and an filled arrow head on the other side of the edge.
+The `always after` relationship is indicated by an outlined rectangle on the one side and an filled arrow head on the other side of the edge.
 
 <img src="imgs/always_after.png" width="200px"/>
 
 In the example above `check ticket` is `always after` `register request`.
 
 ###### `always before`
-The `always before` relationship is indicated by an outlinded rectangle and a filled arrowhead both on the same side of the edge.
+The `always before` relationship is indicated by an outlined rectangle and a filled arrowhead both on the same side of the edge.
 
 <img src="imgs/always_before.png" width="200px"/>
 
@@ -145,16 +145,16 @@ The `next one way` corresponds to the `directly follows` relationship in the lin
 
 <img src="imgs/next_one_way.png" width="200px"/>
 
-In the example above `reinitate request` is `directly followed` by `examine thorougly`.
+In the example above `reinitiate request` is `directly followed` by `examine thoroughly`.
 
 ###### `next both ways`
 
 The `next both ways` relationship is indicated by an outlined circle and a filled arrowhead on both sides of the edge.
-The `next both ways` relatonship corresponds to the `next one way` relationship in both directions.
+The `next both ways` relationship corresponds to the `next one way` relationship in both directions.
 
 <img src="imgs/next_both_ways.png" width="200px"/>
 
-In the example above `check ticket` and `examine thorougly`   `directly follow` each other in both directions. That means they are `next both ways`.
+In the example above `check ticket` and `examine thoroughly`   `directly follow` each other in both directions. That means they are `next both ways`.
 
 #### Node coloring
 
@@ -170,7 +170,7 @@ In order not to clutter up the entire graph with information the graph is often 
 
 ###### 1. Transitive reduction of the `always` relationship
 
-Since both `always` relationships are trasitive it does not make sense to show every pair in the relationship.
+Since both `always` relationships are transitive it does not make sense to show every pair in the relationship.
 Instead the _transitive reduction_ of the relationship is shown. That means in the actual relationship every node has an edge to all nodes it can reach starting form itself.
 
 ###### 2. Relationship hierarchy
@@ -198,7 +198,7 @@ The same principle can apply to other types of relationship pairs.
 
 #### Activity tooltip
 
-By clicking on a node the application is going toi present a 
+By clicking on a node the application is going to present a 
 tooltip in order to display the full name on the node alongside the `counter` relationship of the log skeleton.
 
 <img src="imgs/counter.png" width="300px">
@@ -212,11 +212,11 @@ On the left side of the application the `required` and `forbidden` activities ca
 
 <img src="imgs/forbid-req.png">
 
-By clicking onto certain activities they will either be _required_ or _forbidden_. Red marked activites indicates `forbidden` and green marked indicate `required`.
+By clicking onto certain activities they will either be _required_ or _forbidden_. Red marked activities indicates `forbidden` and green marked indicate `required`.
 
-Forbidden activites means that only traces will be included into the analysis that **do not** include all the forbidden activities.
+Forbidden activities means that only traces will be included into the analysis that **do not** include all the forbidden activities.
 
-Required activities means that only traces will be included into te analysis that include **all** of the required activities.
+Required activities means that only traces will be included into the analysis that include **all** of the required activities.
 
 ## Filtering activities
 
@@ -230,7 +230,7 @@ Remember that the `always` relationships are transitive. That means that not sho
 
 ## Filtering relationships
 
-On the right hand side of the application the graph can be filterd to only display certain relationships
+On the right-hand side of the application the graph can be filtered to only display certain relationships
 
 <img src="imgs/filter-rel.png">
 
@@ -257,7 +257,7 @@ Probably the backend servers are currently down. Just try to come back later.
 ###### `File type not supported`
 This error message indicates the you have chosen a wrong file type.
 The application only supports `.xes` or `.csv` files.
-Head over to the [importing section](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#loading-an-event-log-file) of the User Manual for more information on how to impoort files.
+Head over to the [importing section](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#loading-an-event-log-file) of the User Manual for more information on how to import files.
 
 ###### `Could not import file`
 This error message indicates that the file you have chosen is broken.
