@@ -22,7 +22,13 @@
 ## General
 
 This web-based application provides a way to visualize a Log Skeleton model in an interactive way. For further information on the **Log Skeleton** and **Event logs** please click [here](https://arxiv.org/abs/1806.08247).
-The running application can be found following this link: https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app.
+The running application can be found following this link: 
+
+https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app.
+
+**Warning when using the provided link!**
+The server running the application runs on very limited resources. This may cause unexpected behaviour especially when using large event logs.
+Please **DO NOT** upload large event logs to the hosted version of this application. Instead run a local version of the application on you computer. All files that are relatively small are fine to use on the hosted version. An example for that is the `running-example.xes`.
 
 ## Importing event logs
 
