@@ -293,6 +293,7 @@ The `noise threshold` only applies to `always after`, `always before`, `never to
 Setting the `noise threshold` parameter to a certain percentage `x` means that the condition for two activities to be in a certain relationship has to be true in `1 - x` traces.
 
 **Warning when using th `noise threshold`!**
+
 Setting the `noise threshold` to a certain percentage can cause unexpected edges between certain cases. For example it can cause that the `TRACE START` is `always after` some other activity. This is not a bug. This is caused by the definition of the relationships.
 So be careful with using the `noise threshold` and check the definitions of the relationships.
 
