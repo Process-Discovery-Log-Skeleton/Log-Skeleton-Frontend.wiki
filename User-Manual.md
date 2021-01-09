@@ -2,7 +2,8 @@
 
 ## Table of contents:
 - [General](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#general)
-- [Loading an event log file](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#loading-an-event-log-file)
+- [Importing event logs](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-event-logs)
+  - [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files)
 - [Navigation](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigation)
   - [Navigationbar menu](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigationbar-menu)
   - [Zoom & Pan](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#zoom--pan)
@@ -23,7 +24,7 @@
 This web-based application provides a way to visualize a Log Skeleton model in an interactive way. For further information on the **Log Skeleton** and **Event logs** please click [here](https://arxiv.org/abs/1806.08247).
 The running application can be found following this link: https://log-skeleton-frontend-lzrv6ft6ka-ey.a.run.app.
 
-## Loading an event log file
+## Importing event logs
 
 The application supports two types of event log files, other file types will not be accepted.
 
@@ -42,6 +43,7 @@ One way to load an event log is by using the `Load event log file` button in the
 
 After clicking on the button a _file picker_ will appear.
 Choose your `.xes` or `.csv` file and submit the file.
+Continue reading at [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files), in case your event log is `CSV` based.
 Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
 In case of any Errors or unexpected behaviour, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) for more information.
@@ -56,6 +58,7 @@ After that click on `+ New eventlog`:
 <img src="imgs/new-event-log.png" width="300px"/>
 
 As in the first section, a _file picker_ will appear to choose a `.xes` or `.csv` file. Choose your event log file and submit it.
+Continue reading at [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files), in case your event log is `CSV` based.
 Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
 ###### Use `Example event log`
@@ -71,6 +74,48 @@ You should find yourself in a similar view like this:
 <img src="imgs/main-view.png"/>
 
 For any unexpected behaviour, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) section.
+
+
+#### Importing CSV files
+
+When you want to import CSV files there are a few things that need to be set up.
+Two things are required to import CSV files.
+- An identifier column for the traces
+- A prefix that identify trace attributes
+
+The application requires a column to identify activities in a trace and a column to identify traces.
+The identifier of the activities has to be a postfix of the identifer of the identifier for the traces.
+In the frontend the `trace identifier` and the `prefix` have to be specified. 
+By that the application can determine which identifier belongs to the activities.
+The prefix value default to `case:` since this is commonly used.
+
+The User Interface provides a list of the possible columns of the select `.csv` file.
+Select the column that identifies traces.
+
+If your `.csv` file has a different case prefix please specify it in the input field below.
+
+<img src="img/../imgs/csv-picker.png" width="300px">
+
+**Example:**
+
+In this example `CSV` file `concept:name` is the identifier for the activities and 
+`trace:concept:name` is the identifier for the traces. You can see that the first two rows
+both have `Trace1` in the `trace:concept:name`. That means they are in the trace.
+
+| concept:name  | trace:concept:name | name    |
+| ------------- |:-------------:    | -----:  |
+| request       | Trace1            | Request |
+| order         | Trace1            |   Order |
+| abort         | Trace2            |    Abort |
+| ...           | ...               |,,,      |
+
+To import this file you have to select `trace:concept:name` in the trace identifer selection shown in the picture above. Since `trace:` is the prefix for the trace identifiers, `trace:` has to be passed in the input field.
+
+`trace:` + `concept:name` = `trace:concept:name`
+
+
+
+
 
 ## Navigation
 
@@ -247,6 +292,10 @@ The `noise threshold` only applies to `always after`, `always before`, `never to
 
 Setting the `noise threshold` parameter to a certain percentage `x` means that the condition for two activities to be in a certain relationship has to be true in `1 - x` traces.
 
+**Warning when using th `noise threshold`!**
+Setting the `noise threshold` to a certain percentage can cause unexpected edges between certain cases. For example it can cause that the `TRACE START` is `always after` some other activity. This is not a bug. This is caused by the definition of the relationships.
+So be careful with using the `noise threshold` and check the definitions of the relationships.
+
 
 ## Troubleshooting 
 
@@ -262,5 +311,6 @@ Head over to the [importing section](https://github.com/Process-Discovery-Log-Sk
 ###### `Could not import file`
 This error message indicates that the file you have chosen is broken.
 Probably the event log you have imported has a syntactical error.
-Further check if all of you traces and activities follow the `concept:name` standard (only applies to `.xes` files).
+Further check if all of you traces and activities follow the `concept:name` standard (only applies to `.xes` files) when using `XES` files.
+In case of `CSV` check whether your `case prefix` and `trace identifier` are correct.
 
