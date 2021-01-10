@@ -50,7 +50,7 @@ One way to load an event log is by using the `Load event log file` button in the
 After clicking on the button a _file picker_ will appear.
 Choose your `.xes` or `.csv` file and submit the file.
 Continue reading at [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files), in case your event log is `CSV` based.
-Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
+Otherwise continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
 In case of any Errors or unexpected behaviour, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) for more information.
 
@@ -90,7 +90,7 @@ Two things are required to import CSV files.
 - A prefix that identify trace attributes
 
 The application requires a column to identify activities in a trace and a column to identify traces.
-The identifier of the activities has to be a postfix of the identifer of the identifier for the traces.
+The identifier of the activities has to be a postfix of the identifier for the traces.
 In the frontend the `trace identifier` and the `prefix` have to be specified. 
 By that the application can determine which identifier belongs to the activities.
 The prefix value default to `case:` since this is commonly used.
@@ -119,9 +119,7 @@ To import this file you have to select `trace:concept:name` in the trace identif
 
 `trace:` + `concept:name` = `trace:concept:name`
 
-
-
-
+Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
 
 ## Navigation
 
