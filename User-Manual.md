@@ -1,23 +1,44 @@
 <h2 align="center">User Manual 👩🏽‍🏫</h2>
 
 ## Table of contents:
-- [General](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#general)
-- [Importing event logs](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-event-logs)
-  - [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files)
-- [Navigation](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigation)
-  - [Navigationbar menu](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigationbar-menu)
-  - [Zoom & Pan](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#zoom--pan)
-- [Visualisation of the Log Skeleton](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#visualisation-of-the-log-skeleton)
-  - [Nodes](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#visualisation-of-the-log-skeleton)
-  - [Edges](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#edges)
-  - [Node coloring](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#node-coloring)
-  - [Edge filtering](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#edge-filtering)
-  - [Activity tooltip](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#activity-tooltip)
-- [Forbidden & Required activities](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#forbidden--required-activities)
-- [Filtering activities](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#filtering-activities)
-- [Filtering relationships](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#filtering-activities)
-- [Noise Threshold](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#noise-threshold)
-- [Troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#noise-threshold)
+- [Table of contents:](#table-of-contents)
+- [General](#general)
+- [Importing event logs](#importing-event-logs)
+        - [1. Use the green _Load event log file_ button](#1-use-the-green-load-event-log-file-button)
+        - [2. Use the _New event log_ button](#2-use-the-new-event-log-button)
+        - [Use _Example event log_](#use-example-event-log)
+        - [Transition to the main view](#transition-to-the-main-view)
+    - [Importing CSV files](#importing-csv-files)
+- [Navigation](#navigation)
+    - [Navigationbar menu](#navigationbar-menu)
+        - [1. _New event log_](#1-new-event-log)
+        - [2. _Clear_](#2-clear)
+        - [3. _Reset_](#3-reset)
+    - [Status bar](#status-bar)
+    - [Zoom & Pan](#zoom--pan)
+- [Visualisation of the Log Skeleton](#visualisation-of-the-log-skeleton)
+    - [Nodes](#nodes)
+    - [Edges](#edges)
+        - [_always after_](#always-after)
+        - [_always before_](#always-before)
+        - [_never together_](#never-together)
+        - [_next one_way`](#next-one-way)
+        - [_next both_ways`](#next-both-ways)
+    - [Node coloring](#node-coloring)
+    - [Edge filtering](#edge-filtering)
+        - [1. Transitive reduction of the _always_ relationship](#1-transitive-reduction-of-the-always-relationship)
+        - [2. Relationship hierarchy](#2-relationship-hierarchy)
+        - [3. Relationship merge](#3-relationship-merge)
+    - [Activity tooltip](#activity-tooltip)
+- [Forbidden & Required activities](#forbidden--required-activities)
+- [Filtering activities](#filtering-activities)
+- [Filtering relationships](#filtering-relationships)
+- [Noise Threshold](#noise-threshold)
+- [Troubleshooting](#troubleshooting)
+  - [Error messages](#error-messages)
+        - [_Failed to fetch_](#failed-to-fetch)
+        - [_File type not supported_](#file-type-not-supported)
+        - [_Could not import file_](#could-not-import-file)
 
 ## General
 
@@ -49,10 +70,10 @@ One way to load an event log is by using the `Load event log file` button in the
 
 After clicking on the button a _file picker_ will appear.
 Choose your `.xes` or `.csv` file and submit the file.
-Continue reading at [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files), in case your event log is `CSV` based.
-Otherwise continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
+Continue reading at [Importing CSV files](#importing-csv-files), in case your event log is `CSV` based.
+Otherwise continue reading at [Transition to the main view](#transistion-to-the-main-view).
 
-In case of any Errors or unexpected behaviour, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) for more information.
+In case of any Errors or unexpected behaviour, please head over to the [troubleshooting](#troubleshooting) for more information.
 
 ###### 2. Use the `New event log` button
 Another way to load an event log is by using the `New event log` button.
@@ -64,8 +85,8 @@ After that click on `+ New eventlog`:
 <img src="imgs/new-event-log.png" width="300px"/>
 
 As in the first section, a _file picker_ will appear to choose a `.xes` or `.csv` file. Choose your event log file and submit it.
-Continue reading at [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files), in case your event log is `CSV` based.
-Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
+Continue reading at [Importing CSV files](#importing-csv-files), in case your event log is `CSV` based.
+Continue reading at [Transition to the main view](#transistion-to-the-main-view).
 
 ###### Use `Example event log`
 A third way to get started is by clicking on the `Use example event log` button right below the green `Load event log file` button mentioned in the first section.
@@ -79,7 +100,7 @@ You should find yourself in a similar view like this:
 
 <img src="imgs/main-view.png"/>
 
-For any unexpected behaviour, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) section.
+For any unexpected behaviour, please head over to the [troubleshooting](#troubleshooting) section.
 
 
 #### Importing CSV files
@@ -119,7 +140,7 @@ To import this file you have to select `trace:concept:name` in the trace identif
 
 `trace:` + `concept:name` = `trace:concept:name`
 
-Continue reading at [Transition to the main view](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#transistion-to-the-main-view).
+Continue reading at [Transition to the main view](#transistion-to-the-main-view).
 
 ## Navigation
 
@@ -129,7 +150,7 @@ Continue reading at [Transition to the main view](https://github.com/Process-Dis
 
 ###### 1. `New event log`
 
-For further info on this button please click [here](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#2-use-the-new-event-log-button)
+For further info on this button please click [here](#2-use-the-new-event-log-button)
 
 ###### 2. `Clear`
 
@@ -163,7 +184,7 @@ Some of them are:
 - Offline backend servers
 - Wrong file type
 
-For any unexpected error messages, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) section.
+For any unexpected error messages, please head over to the [troubleshooting](#troubleshooting) section.
 
 #### Zoom & Pan
 
@@ -347,7 +368,7 @@ Probably the backend servers are currently down. Just try to come back later.
 ###### `File type not supported`
 This error message indicates the you have chosen a wrong file type.
 The application only supports `.xes` or `.csv` files.
-Head over to the [importing section](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#loading-an-event-log-file) of the User Manual for more information on how to import files.
+Head over to the [importing section](#loading-an-event-log-file) of the User Manual for more information on how to import files.
 
 ###### `Could not import file`
 This error message indicates that the file you have chosen is broken.
