@@ -141,6 +141,30 @@ By clicking on the button the application will get reset and the log skeleton mo
 The `Reset` button provides a way to reset the application.
 In contrast to the `Clear` button this time the log-skeleton model will not be removed. The only thing that happens is that all the settings are reset to its default value.
 
+
+#### Status bar
+
+The statur bar in the navgiation bar provides an indication for the user
+whether the file uploaded is correct.
+In case of a green checkmark as seen in the image below the 
+file was successfully imported by the application.
+
+<img src="imgs/status-succ.png" width="300px">
+
+Nevertheless, in some cases the application is not able to import the file.
+Errors are indicated by the red cross. By clicking on the
+status bar section in the navigation bar the `Status` overlay can be opened.
+
+<img src="imgs/status-err.png" width="300px">
+
+Keep in mind that there are many scenarios where the importing can fail.
+Some of them are:
+- Broken event log file
+- Offline backend servers
+- Wrong file type
+
+For any unexpected error messages, please head over to the [troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#troubleshooting) section.
+
 #### Zoom & Pan
 
 The Log-Skeleton graph view provides a way to zoom in and out and pan the graph.
@@ -303,6 +327,18 @@ So be careful with using the `noise threshold` and check the definitions of the 
 
 
 ## Troubleshooting 
+
+### Error messages
+
+The application provides a notification system to inform the user 
+of any critical changes in the application.
+
+As seen in the image below in the top right corner an error notification message is provided. In this case the uploaded file is of a unsupported file type.
+
+<img src="imgs/error-msg.png">
+
+A few of the commonly fired error messages are explained below.
+For any unexpected behaviour please contact the development team for further support.
 
 ###### `Failed to fetch`
 This error indicates that something is broken in the backend.
