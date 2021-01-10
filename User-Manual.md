@@ -5,10 +5,10 @@
 - [Table of contents:](#table-of-contents)
 - [General](#general)
 - [Importing event logs](#importing-event-logs)
-        - [1. Use the green `Load event log file` button](#1-use-the-green-load-event-log-file-button)
-        - [2. Use the `New event log` button](#2-use-the-new-event-log-button)
-        - [Use `Example event log`](#use-example-event-log)
-        - [Transition to the main view](#transition-to-the-main-view)
+    - [1. Use the green `Load event log file` button](#1-use-the-green-load-event-log-file-button)
+    - [2. Use the `New event log` button](#2-use-the-new-event-log-button)
+    - [Use `Example event log`](#use-example-event-log)
+    - [Transition to the main view](#transition-to-the-main-view)
     - [Importing CSV files](#importing-csv-files)
 - [Navigation](#navigation)
     - [Navigationbar menu](#navigationbar-menu)
@@ -37,9 +37,9 @@
 - [Noise Threshold](#noise-threshold)
 - [Troubleshooting](#troubleshooting)
   - [Error messages](#error-messages)
-        - [`Failed to fetch`](#failed-to-fetch)
-        - [`File type not supported`](#file-type-not-supported)
-        - [`Could not import file`](#could-not-import-file)
+  - [`Failed to fetch`](#failed-to-fetch)
+  - [`File type not supported`](#file-type-not-supported)
+  - [`Could not import file`](#could-not-import-file)
 
 ## General
 
