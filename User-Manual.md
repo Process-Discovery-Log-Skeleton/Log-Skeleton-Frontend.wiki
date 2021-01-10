@@ -6,6 +6,7 @@
   - [Importing CSV files](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#importing-csv-files)
 - [Navigation](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigation)
   - [Navigationbar menu](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#navigationbar-menu)
+  - [Status bar](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#status-bar)
   - [Zoom & Pan](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#zoom--pan)
 - [Visualisation of the Log Skeleton](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#visualisation-of-the-log-skeleton)
   - [Nodes](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#visualisation-of-the-log-skeleton)
@@ -18,6 +19,7 @@
 - [Filtering relationships](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#filtering-activities)
 - [Noise Threshold](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#noise-threshold)
 - [Troubleshooting](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#noise-threshold)
+  - [Error messages](https://github.com/Process-Discovery-Log-Skeleton/Log-Skeleton-Frontend/wiki/User-Manual#error-messages)
 
 ## General
 
