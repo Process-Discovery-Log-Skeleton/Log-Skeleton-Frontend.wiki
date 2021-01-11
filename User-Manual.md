@@ -135,7 +135,7 @@ both have `Trace1` in the `trace:concept:name`. That means they are in the trace
 | request       | Trace1            | Request |
 | order         | Trace1            |   Order |
 | abort         | Trace2            |    Abort |
-| ...           | ...               |,,,      |
+| ...           | ...               |...      |
 
 To import this file you have to select `trace:concept:name` in the trace identifer selection shown in the picture above. Since `trace:` is the prefix for the trace identifiers, `trace:` has to be passed in the input field.
 
